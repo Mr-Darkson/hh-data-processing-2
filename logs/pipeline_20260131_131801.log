@@ -1,0 +1,20 @@
+2026-01-31 13:18:01 - DataPipeline - INFO - Начало обучения модели
+2026-01-31 13:18:01 - DataPipeline - INFO - Размер данных: X=(52131, 31), y=(52131,)
+2026-01-31 13:18:01 - DataPipeline - INFO - Удалено строк с NaN: 0
+2026-01-31 13:18:01 - DataPipeline - INFO - После очистки: X=(52131, 31), y=(52131,)
+2026-01-31 13:18:01 - DataPipeline - INFO - Разделение данных: train=(41704, 31), test=(10427, 31)
+2026-01-31 13:18:01 - DataPipeline - INFO - Будут обучены модели: ['random_forest', 'gradient_boosting', 'ridge', 'lasso']
+2026-01-31 13:18:01 - DataPipeline - INFO - Обучение модели: random_forest
+2026-01-31 13:18:02 - DataPipeline - INFO -   random_forest: R²=0.030, MAE=49,228
+2026-01-31 13:18:02 - DataPipeline - INFO - Обучение модели: gradient_boosting
+2026-01-31 13:18:06 - DataPipeline - INFO -   gradient_boosting: R²=0.055, MAE=48,888
+2026-01-31 13:18:06 - DataPipeline - INFO - Обучение модели: ridge
+2026-01-31 13:18:06 - DataPipeline - INFO -   ridge: R²=0.038, MAE=50,160
+2026-01-31 13:18:06 - DataPipeline - INFO - Обучение модели: lasso
+2026-01-31 13:18:06 - DataPipeline - INFO -   lasso: R²=-0.000, MAE=54,034
+2026-01-31 13:18:06 - DataPipeline - INFO - Лучшая модель: gradient_boosting с R²=0.055
+2026-01-31 13:18:06 - DataPipeline - INFO - Метрики модели:
+2026-01-31 13:18:06 - DataPipeline - INFO -   R² на тесте: 0.055
+2026-01-31 13:18:06 - DataPipeline - INFO -   MAE на тесте: 48,888 руб.
+2026-01-31 13:18:06 - DataPipeline - INFO -   MAPE: 5775.8%
+2026-01-31 13:18:06 - DataPipeline - INFO - Модель зарегистрирована: salary_predictor версия v1_20260131_131806
